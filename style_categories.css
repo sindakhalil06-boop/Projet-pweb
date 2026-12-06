@@ -1,0 +1,143 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f6fa;
+    color: #202b3c;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #102a43;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    background-color: #176b87;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 18px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background-color: #0b4054;
+    border-radius: 5px;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    margin: 25px auto;
+    padding: 25px;
+    width: 85%;
+    background-color: white;
+    border-radius: 10px;
+}
+
+section h2 {
+    color: #176b87;
+    margin-bottom: 18px;
+}
+
+article {
+    background-color: #edf4f8;
+    margin: 10px 0;
+    padding: 18px;
+    border-left: 5px solid #176b87;
+    border-radius: 5px;
+    transition: transform 0.3s;
+}
+
+article:hover {
+    transform: translateX(5px);
+}
+
+article h3 {
+    color: #102a43;
+    margin-bottom: 8px;
+}
+
+article p {
+    text-align: justify;
+}
+
+section ul {
+    margin-left: 25px;
+}
+
+section li {
+    margin: 8px 0;
+}
+
+aside {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 25px auto;
+    padding: 25px;
+    width: 85%;
+    background-color: #dceef4;
+    border-radius: 10px;
+}
+
+aside h2 {
+    color: #176b87;
+    margin-bottom: 15px;
+}
+
+iframe {
+    max-width: 100%;
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #102a43;
+    color: white;
+    padding: 25px;
+}
+
+footer a {
+    color: #8ed6e8;
+    margin: 5px;
+}
+
+@media screen and (max-width: 700px) {
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    section, aside {
+        width: 90%;
+        padding: 15px;
+    }
+
+    iframe {
+        width: 100%;
+        height: 220px;
+    }
+}
